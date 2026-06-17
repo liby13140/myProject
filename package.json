@@ -1,0 +1,20 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "dev:first": "pnpm run -C packages/app-first dev",
+    "dev:second": "pnpm run -C packages/app-second dev",
+    "build:first": "pnpm run -C packages/app-first build",
+    "build:second": "pnpm run -C packages/app-second build",
+    "dev:all": "concurrently \"pnpm run -C packages/app-first dev\" \"pnpm run -C packages/app-second dev\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.27.0",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

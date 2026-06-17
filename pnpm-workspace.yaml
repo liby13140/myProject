@@ -1,0 +1,4 @@
+packages: 
+  # 告诉pnpm 哪些文件夹包含项目
+  - packages/*
+  - common/*
